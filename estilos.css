@@ -2,6 +2,7 @@ body{
     background-color: rgb(0, 0, 0);
     color: rgb(255, 255, 255);
     font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
 }
 .Mecánicadefluidos{
     background-color: rgb(0, 0, 0);
@@ -22,6 +23,7 @@ body{
     background-color: black;
     color: rgb(251, 255, 0);
     border-style: double;
+    margin: auto;
 }
 .Titulo1{
     text-decoration: underline;
